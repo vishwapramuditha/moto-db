@@ -3,8 +3,8 @@
   "driverStandings": [
     {
       "position": 1,
-      "points": 371.0,
-      "wins": 9,
+      "points": 396.0,
+      "wins": 10,
       "Driver": {
         "driverId": "antonelli",
         "permanentNumber": "12",
@@ -42,12 +42,13 @@
         334.0,
         349.0,
         359.0,
-        371.0
+        371.0,
+        396.0
       ]
     },
     {
       "position": 2,
-      "points": 284.0,
+      "points": 296.0,
       "wins": 4,
       "Driver": {
         "driverId": "max_verstappen",
@@ -86,100 +87,13 @@
         216.0,
         241.0,
         259.0,
-        284.0
+        284.0,
+        296.0
       ]
     },
     {
       "position": 3,
-      "points": 240.0,
-      "wins": 1,
-      "Driver": {
-        "driverId": "hamilton",
-        "permanentNumber": "44",
-        "code": "HAM",
-        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
-        "givenName": "Lewis",
-        "familyName": "Hamilton",
-        "dateOfBirth": "1985-01-07",
-        "nationality": "British"
-      },
-      "Constructor": {
-        "constructorId": "ferrari",
-        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
-        "name": "Ferrari",
-        "nationality": "Italian"
-      },
-      "pointsProgression": [
-        12.0,
-        27.0,
-        35.0,
-        43.0,
-        61.0,
-        79.0,
-        104.0,
-        114.0,
-        129.0,
-        141.0,
-        151.0,
-        163.0,
-        171.0,
-        171.0,
-        179.0,
-        194.0,
-        202.0,
-        214.0,
-        232.0,
-        234.0,
-        240.0
-      ]
-    },
-    {
-      "position": 4,
-      "points": 231.0,
-      "wins": 3,
-      "Driver": {
-        "driverId": "norris",
-        "permanentNumber": "1",
-        "code": "NOR",
-        "url": "http://en.wikipedia.org/wiki/Lando_Norris",
-        "givenName": "Lando",
-        "familyName": "Norris",
-        "dateOfBirth": "1999-11-13",
-        "nationality": "British"
-      },
-      "Constructor": {
-        "constructorId": "mclaren",
-        "url": "https://en.wikipedia.org/wiki/McLaren",
-        "name": "McLaren",
-        "nationality": "British"
-      },
-      "pointsProgression": [
-        10.0,
-        10.0,
-        20.0,
-        38.0,
-        38.0,
-        38.0,
-        53.0,
-        59.0,
-        71.0,
-        77.0,
-        102.0,
-        127.0,
-        139.0,
-        154.0,
-        154.0,
-        156.0,
-        168.0,
-        178.0,
-        188.0,
-        213.0,
-        231.0
-      ]
-    },
-    {
-      "position": 5,
-      "points": 230.0,
+      "points": 248.0,
       "wins": 3,
       "Driver": {
         "driverId": "russell",
@@ -218,12 +132,103 @@
         208.0,
         216.0,
         228.0,
-        230.0
+        230.0,
+        248.0
+      ]
+    },
+    {
+      "position": 4,
+      "points": 248.0,
+      "wins": 1,
+      "Driver": {
+        "driverId": "hamilton",
+        "permanentNumber": "44",
+        "code": "HAM",
+        "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton",
+        "givenName": "Lewis",
+        "familyName": "Hamilton",
+        "dateOfBirth": "1985-01-07",
+        "nationality": "British"
+      },
+      "Constructor": {
+        "constructorId": "ferrari",
+        "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+        "name": "Ferrari",
+        "nationality": "Italian"
+      },
+      "pointsProgression": [
+        12.0,
+        27.0,
+        35.0,
+        43.0,
+        61.0,
+        79.0,
+        104.0,
+        114.0,
+        129.0,
+        141.0,
+        151.0,
+        163.0,
+        171.0,
+        171.0,
+        179.0,
+        194.0,
+        202.0,
+        214.0,
+        232.0,
+        234.0,
+        240.0,
+        248.0
+      ]
+    },
+    {
+      "position": 5,
+      "points": 241.0,
+      "wins": 3,
+      "Driver": {
+        "driverId": "norris",
+        "permanentNumber": "1",
+        "code": "NOR",
+        "url": "http://en.wikipedia.org/wiki/Lando_Norris",
+        "givenName": "Lando",
+        "familyName": "Norris",
+        "dateOfBirth": "1999-11-13",
+        "nationality": "British"
+      },
+      "Constructor": {
+        "constructorId": "mclaren",
+        "url": "https://en.wikipedia.org/wiki/McLaren",
+        "name": "McLaren",
+        "nationality": "British"
+      },
+      "pointsProgression": [
+        10.0,
+        10.0,
+        20.0,
+        38.0,
+        38.0,
+        38.0,
+        53.0,
+        59.0,
+        71.0,
+        77.0,
+        102.0,
+        127.0,
+        139.0,
+        154.0,
+        154.0,
+        156.0,
+        168.0,
+        178.0,
+        188.0,
+        213.0,
+        231.0,
+        241.0
       ]
     },
     {
       "position": 6,
-      "points": 216.0,
+      "points": 222.0,
       "wins": 1,
       "Driver": {
         "driverId": "leclerc",
@@ -262,12 +267,13 @@
         199.0,
         211.0,
         215.0,
-        216.0
+        216.0,
+        222.0
       ]
     },
     {
       "position": 7,
-      "points": 146.0,
+      "points": 161.0,
       "wins": 0,
       "Driver": {
         "driverId": "piastri",
@@ -306,12 +312,13 @@
         123.0,
         123.0,
         131.0,
-        146.0
+        146.0,
+        161.0
       ]
     },
     {
       "position": 8,
-      "points": 122.0,
+      "points": 126.0,
       "wins": 0,
       "Driver": {
         "driverId": "hadjar",
@@ -350,12 +357,13 @@
         105.0,
         107.0,
         122.0,
-        122.0
+        122.0,
+        126.0
       ]
     },
     {
       "position": 9,
-      "points": 82.0,
+      "points": 84.0,
       "wins": 0,
       "Driver": {
         "driverId": "lawson",
@@ -394,7 +402,8 @@
         70.0,
         76.0,
         82.0,
-        82.0
+        82.0,
+        84.0
       ]
     },
     {
@@ -438,6 +447,7 @@
         40.0,
         40.0,
         40.0,
+        50.0,
         50.0
       ]
     },
@@ -477,6 +487,7 @@
         28.0,
         30.0,
         36.0,
+        37.0,
         37.0,
         37.0,
         37.0,
@@ -526,6 +537,7 @@
         27.0,
         27.0,
         27.0,
+        35.0,
         35.0
       ]
     },
@@ -570,12 +582,13 @@
         19.0,
         19.0,
         19.0,
+        19.0,
         19.0
       ]
     },
     {
       "position": 14,
-      "points": 14.0,
+      "points": 15.0,
       "wins": 0,
       "Driver": {
         "driverId": "bortoleto",
@@ -614,7 +627,8 @@
         10.0,
         14.0,
         14.0,
-        14.0
+        14.0,
+        15.0
       ]
     },
     {
@@ -657,6 +671,7 @@
         11.0,
         11.0,
         11.0,
+        12.0,
         12.0,
         12.0
       ]
@@ -702,6 +717,7 @@
         7.0,
         7.0,
         7.0,
+        11.0,
         11.0
       ]
     },
@@ -740,6 +756,7 @@
         3.0,
         3.0,
         3.0,
+        7.0,
         7.0,
         7.0,
         7.0,
@@ -790,6 +807,7 @@
         7.0,
         7.0,
         7.0,
+        7.0,
         7.0
       ]
     },
@@ -819,6 +837,7 @@
         0.0,
         1.0,
         1.0,
+        5.0,
         5.0,
         5.0,
         5.0,
@@ -878,6 +897,7 @@
         1.0,
         1.0,
         1.0,
+        1.0,
         1.0
       ]
     },
@@ -922,6 +942,7 @@
         0.0,
         1.0,
         1.0,
+        1.0,
         1.0
       ]
     },
@@ -946,6 +967,7 @@
         "nationality": "British"
       },
       "pointsProgression": [
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1010,6 +1032,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -1034,6 +1057,7 @@
         "nationality": "American"
       },
       "pointsProgression": [
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1098,6 +1122,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     }
@@ -1105,8 +1130,8 @@
   "constructorStandings": [
     {
       "position": 1,
-      "points": 601.0,
-      "wins": 12,
+      "points": 644.0,
+      "wins": 13,
       "Constructor": {
         "constructorId": "mercedes",
         "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
@@ -1134,12 +1159,13 @@
         542.0,
         565.0,
         587.0,
-        601.0
+        601.0,
+        644.0
       ]
     },
     {
       "position": 2,
-      "points": 456.0,
+      "points": 470.0,
       "wins": 2,
       "Constructor": {
         "constructorId": "ferrari",
@@ -1168,12 +1194,13 @@
         413.0,
         443.0,
         449.0,
-        456.0
+        456.0,
+        470.0
       ]
     },
     {
       "position": 3,
-      "points": 420.0,
+      "points": 436.0,
       "wins": 4,
       "Constructor": {
         "constructorId": "red_bull",
@@ -1202,12 +1229,13 @@
         335.0,
         362.0,
         395.0,
-        420.0
+        420.0,
+        436.0
       ]
     },
     {
       "position": 4,
-      "points": 377.0,
+      "points": 402.0,
       "wins": 3,
       "Constructor": {
         "constructorId": "mclaren",
@@ -1236,12 +1264,13 @@
         301.0,
         311.0,
         344.0,
-        377.0
+        377.0,
+        402.0
       ]
     },
     {
       "position": 5,
-      "points": 106.0,
+      "points": 108.0,
       "wins": 0,
       "Constructor": {
         "constructorId": "rb",
@@ -1270,7 +1299,8 @@
         94.0,
         100.0,
         106.0,
-        106.0
+        106.0,
+        108.0
       ]
     },
     {
@@ -1304,6 +1334,7 @@
         67.0,
         67.0,
         67.0,
+        85.0,
         85.0
       ]
     },
@@ -1338,12 +1369,13 @@
         26.0,
         27.0,
         27.0,
+        27.0,
         27.0
       ]
     },
     {
       "position": 8,
-      "points": 26.0,
+      "points": 27.0,
       "wins": 0,
       "Constructor": {
         "constructorId": "audi",
@@ -1372,7 +1404,8 @@
         21.0,
         25.0,
         26.0,
-        26.0
+        26.0,
+        27.0
       ]
     },
     {
@@ -1406,6 +1439,7 @@
         12.0,
         12.0,
         12.0,
+        16.0,
         16.0
       ]
     },
@@ -1435,6 +1469,7 @@
         3.0,
         3.0,
         3.0,
+        7.0,
         7.0,
         7.0,
         7.0,
@@ -1474,9 +1509,10 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     }
   ],
-  "updated_at": "2026-11-27T06:53:56.256026+00:00"
+  "updated_at": "2026-11-30T10:46:24.275655+00:00"
 }
