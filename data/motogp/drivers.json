@@ -509,7 +509,7 @@
     },
     {
       "id": "b31fb050-e422-4aec-bca3-10988f9ca858",
-      "full_name": "Deniz öncü",
+      "full_name": "Deniz Öncü",
       "country": {
         "iso": "TR",
         "name": "Türkiye",
@@ -1887,5 +1887,5 @@
     }
   ],
   "total": 145,
-  "updated_at": "2026-11-23T14:04:27.483819Z"
+  "updated_at": "2026-11-30T14:58:02.505899Z"
 }
