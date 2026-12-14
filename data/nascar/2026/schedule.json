@@ -1,7 +1,7 @@
 {
   "season": "2026",
   "total_races": 98,
-  "updated_at": "2026-12-07T16:32:45.113015Z",
+  "updated_at": "2026-12-14T21:52:58.298998Z",
   "series": {
     "cup": [
       {
@@ -332,7 +332,7 @@
           },
           {
             "event_name": "Practice 1",
-            "notes": " ",
+            "notes": "Single Car Practice - 3 Groups",
             "start_time_utc": "2026-02-11T15:00:00",
             "run_type": 1
           },
