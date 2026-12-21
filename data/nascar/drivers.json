@@ -716,7 +716,7 @@
       "last_name": "Keselowski",
       "full_name": "Brad Keselowski",
       "manufacturer": "https://www.nascar.com/wp-content/uploads/sites/7/2026/06/10/Ford_Racing_Oval-330x124.png",
-      "team": "RFK Racing",
+      "team": "",
       "image": "https://www.nascar.com/wp-content/uploads/sites/7/2025/01/30/Brad-Keselowski-Helmet_resized.png",
       "twitter": "@keselowski"
     },
@@ -1666,9 +1666,9 @@
       "last_name": "Buescher",
       "full_name": "Chris Buescher",
       "manufacturer": "https://www.nascar.com/wp-content/uploads/sites/7/2026/06/10/Ford_Racing_Oval-330x124.png",
-      "team": "RFK Racing",
+      "team": "Roush Fenway Racing",
       "image": "https://www.nascar.com/wp-content/uploads/sites/7/2026/01/26/Chris-Buescher-Helmet_resized.png",
-      "twitter": "@Chris_Buescher"
+      "twitter": ""
     },
     {
       "id": 4010,
@@ -6426,7 +6426,7 @@
       "last_name": "Preece",
       "full_name": "Ryan Preece",
       "manufacturer": "https://www.nascar.com/wp-content/uploads/sites/7/2026/06/10/Ford_Racing_Oval-330x124.png",
-      "team": "RFK Racing",
+      "team": "Roush Fenway Racing",
       "image": "https://www.nascar.com/wp-content/uploads/sites/7/2025/01/28/Ryan-Preece-Helmet.png",
       "twitter": "@RyanPreece_"
     },
@@ -7742,5 +7742,5 @@
     }
   ],
   "total": 774,
-  "updated_at": "2026-12-14T21:52:56.021685Z"
+  "updated_at": "2026-12-21T12:30:14.392696Z"
 }
