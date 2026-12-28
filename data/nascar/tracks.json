@@ -39,8 +39,8 @@
     {
       "id": 209,
       "name": "Canadian Tire Motorsport Park",
-      "type": "Intermediate",
-      "length": 1.54,
+      "type": "Road Course",
+      "length": 2.459,
       "city": "Bowmanville",
       "state": "Ontario",
       "image": "https://www.nascar.com/wp-content/uploads/sites/7/2021/06/24/111.png"
@@ -443,5 +443,5 @@
     }
   ],
   "total": 49,
-  "updated_at": "2026-12-21T12:30:15.576181Z"
+  "updated_at": "2026-12-28T13:49:13.735025Z"
 }
