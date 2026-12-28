@@ -15,7 +15,7 @@
   },
   "date": "2025-06-15",
   "time": "18:00:00Z",
-  "updated_at": "2026-12-21T08:01:30.147907Z",
+  "updated_at": "2026-12-28T08:58:25.793218Z",
   "results": [
     {
       "number": "63",
@@ -652,7 +652,7 @@
       },
       "grid": "7",
       "laps": "66",
-      "status": "Retired",
+      "status": "Finished",
       "Time": {
         "millis": "5042470",
         "time": ""
